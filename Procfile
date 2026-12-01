@@ -1,1 +1,1 @@
-web: python superspeed tg.py
+web: python superspeedtg.py
