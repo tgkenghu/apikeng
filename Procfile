@@ -1,1 +1,1 @@
-web: python web_panel_v4.py
+web: python superspeed tg.py
